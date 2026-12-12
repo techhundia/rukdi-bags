@@ -1,9 +1,9 @@
 // Products: naam, price aur photo yahan se badlein
 const products = [
-  { name: "College Bags", old: "1,099.00", price: "499.00", img: "images/p-college.jpg" },
-  { name: "Office Bags", old: "1,099.00", price: "499.00", img: "images/p-office.jpg" },
-  { name: "Kids Bags", old: "1,099.00", price: "499.00", img: "images/p-kids.jpg" },
-  { name: "Tuck Model Backpack", old: "1,099.00", price: "499.00", img: "images/p-tuck.jpg" }
+  { name: "College Bags", old: "1,099.00", price: "499.00", img: "https://placehold.co/500x500/e8e9e7/1c2a1d?text=College+Bag" },
+  { name: "Office Bags", old: "1,099.00", price: "499.00", img: "https://placehold.co/500x500/e8e9e7/1c2a1d?text=Office+Bag" },
+  { name: "Kids Bags", old: "1,099.00", price: "499.00", img: "https://placehold.co/500x500/e8e9e7/1c2a1d?text=Kids+Bag" },
+  { name: "Tuck Model Backpack", old: "1,099.00", price: "499.00", img: "https://placehold.co/500x500/e8e9e7/1c2a1d?text=Backpack" }
 ];
 const box = document.getElementById("products");
 
